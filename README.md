@@ -1,6 +1,6 @@
 # SAMANVAYA 2027
 
-Website for **SAMANVAYA 2027**, an international conference on pure and applied mathematics held from 31 May to 2 June 2027. The host is the School of Mathematical and Statistical Sciences (SMSS) at IIT Mandi, Kamand, Himachal Pradesh.
+Website for **SAMANVAYA-2027**: International Conference on Mathematical, Statistical, Computational Modelling, Analysis and Application, held from 9 to 11 June 2027. The host is the School of Mathematical and Statistical Sciences (SMSS) at IIT Mandi, Kamand, Himachal Pradesh.
 
 **Live site:** https://iit-mandi-smss.github.io
 

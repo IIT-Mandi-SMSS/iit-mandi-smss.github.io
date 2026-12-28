@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Registration | SAMANVAYA 2027</title>
-<meta name="description" content="SAMANVAYA 2027: an international conference on pure and applied mathematics, 31 May – 2 June 2027, School of Mathematical and Statistical Sciences, IIT Mandi.">
+<meta name="description" content="SAMANVAYA 2027: International Conference on Mathematical, Statistical, Computational Modelling, Analysis and Application, 9–11 June 2027, School of Mathematical and Statistical Sciences, IIT Mandi.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
@@ -22,6 +22,13 @@
 .reg-list li{margin-bottom:6px}
 .reg-gap{margin-top:clamp(20px,2.4vw,32px)}
 .reg-def th{width:42%;font-weight:600;color:var(--muted);font-size:14.5px}
+.fee-table{font-size:15px}
+.reg-fnote{margin-top:10px}
+.fee-table th,.fee-table td{white-space:nowrap}
+.fee-table .on{background:color-mix(in srgb,var(--blue2) 10%,transparent)}
+.fee-table thead th.on{color:var(--blue2)}
+.fee-table tbody th{font-weight:600;color:var(--ink)}
+@media(max-width:600px){.fee-table{font-size:12.5px}.fee-table th,.fee-table td{padding:8px 4px}.fee-table tbody th{white-space:normal;padding-left:0}}
 .reg-def tr:last-child th,.reg-def tr:last-child td{border-bottom:0}
 @media(max-width:460px){.reg-def th,.reg-def td{display:block;width:auto;border:0;padding:2px 0}.reg-def tr{display:block;padding:8px 0;border-bottom:1px solid var(--line)}}
 </style>
@@ -32,7 +39,7 @@
   <div class="bar">
     <a class="brand" href="index.html" aria-label="SAMANVAYA 2027 home">
       <img src="assets/smss-logo.png" alt="School of Mathematical and Statistical Sciences logo" width="44" height="40">
-      <span><b>SAMANVAYA 2027</b><span>IIT Mandi · 31 May – 2 June 2027</span></span>
+      <span><b>SAMANVAYA 2027</b><span>IIT Mandi · 9–11 June 2027</span></span>
     </a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav"><i></i>Menu</button>
     <nav class="nav" id="site-nav" aria-label="Main">
@@ -64,18 +71,18 @@
       <div>
         <h2>Submit an abstract first, then register once it is accepted</h2>
         <p class="lede">Speakers and poster presenters submit an abstract for review and register after they receive a decision. Participants who are not presenting may register directly at any time before registration closes.</p>
-        <p>Every presenting author must hold a paid registration by the registration deadline of 10 May 2027 for the contribution to appear in the programme. All dates on this page are tentative and will be confirmed when the call opens.</p>
+        <p>Submissions are open now. Every presenting author must hold a paid registration by the regular registration deadline of 15 May 2027 for the contribution to appear in the programme. Papers may be presented online or in person; posters are presented in person only.</p>
         <div class="btns">
           <a class="btn primary" href="#submit">Submit an abstract</a>
           <a class="btn ghost" href="#fees">See registration fees</a>
         </div>
       </div>
-      <ul class="dates" aria-label="Key dates (tentative)">
-        <li><time datetime="2026-12-01">1 Dec 2026</time><div>Call for abstracts opens</div></li>
-        <li class="key"><time datetime="2027-02-15">15 Feb 2027</time><div>Abstract submission deadline</div></li>
-        <li><time datetime="2027-03-15">15 Mar 2027</time><div>Notification of acceptance</div></li>
-        <li class="key"><time datetime="2027-05-10">10 May 2027</time><div>Registration closes</div></li>
-        <li><time datetime="2027-05-31">31 May 2027</time><div>Conference begins at IIT Mandi</div></li>
+      <ul class="dates" aria-label="Key dates">
+        <li><time datetime="2027-03-01">1 Mar 2027</time><div>Paper and poster submission deadline</div></li>
+        <li><time datetime="2027-04-05">5 Apr 2027</time><div>Acceptance notification</div></li>
+        <li><time datetime="2027-04-15">15 Apr 2027</time><div>Early-bird registration deadline</div></li>
+        <li><time datetime="2027-05-15">15 May 2027</time><div>Regular registration deadline</div></li>
+        <li class="key"><time datetime="2027-06-09">9–11 Jun 2027</time><div>Conference at IIT Mandi</div></li>
       </ul>
     </div>
   </section>
@@ -84,30 +91,30 @@
     <div class="wrap">
       <div class="section-head">
         <h2>How to submit an abstract</h2>
-        <p>Abstracts are accepted for contributed talks in either track and for the poster session. Topics and formatting rules are on the <a href="call-for-papers.html">Call for papers</a> page.</p>
+        <p>Abstracts are accepted for papers (oral presentations) and posters in any of the three research areas listed on the <a href="call-for-papers.html">Call for papers</a> page.</p>
       </div>
       <ol class="reg-steps">
         <li>
-          <h3>Prepare your abstract with the conference template</h3>
-          <p>Write a single-page abstract of no more than 300 words using the LaTeX or Word template, which will be available from the <a href="call-for-papers.html">Call for papers</a> page. State the title, all authors with affiliations, the presenting author, and whether you prefer a talk or a poster.</p>
+          <h3>Prepare a one-page PDF abstract</h3>
+          <p>Write an abstract of up to 500 words on a single page, saved as a PDF. Include the title, all authors, their affiliations and email addresses, the presenter, and your preferred research area. For a paper, state whether you will give the oral presentation online or in person. Posters are presented in person only.</p>
         </li>
         <li>
           <h3>Submit it through the online portal</h3>
-          <p>Upload the abstract as a PDF through the submission portal between 1 December 2026 and 15 February 2027. You will receive an acknowledgement by email. You may revise the submission until the deadline.</p>
+          <p>Upload the PDF through the submission portal by 1 March 2027. You will receive an acknowledgement by email. You may revise the submission until the deadline.</p>
         </li>
         <li>
-          <h3>Receive the decision on 15 March 2027</h3>
-          <p>Each abstract is reviewed by members of the scientific committee. The decision, and whether the contribution is scheduled as a talk or a poster, is sent to the corresponding author by email.</p>
+          <h3>Receive the decision by 5 April 2027</h3>
+          <p>Each abstract is reviewed by members of the scientific committee. The decision is sent to the corresponding author by email.</p>
         </li>
         <li>
           <h3>Register and pay the fee</h3>
-          <p>The presenting author completes the registration form and pays the fee by the registration deadline of 10 May 2027. Contributions without a registered presenter by that date may be withdrawn from the programme.</p>
+          <p>The presenting author then completes the registration form and pays the fee: by 15 April 2027 for the early-bird rate, or by 15 May 2027 for the regular rate. Contributions without a registered presenter by 15 May 2027 may be withdrawn from the programme.</p>
         </li>
       </ol>
       <div class="btns reg-gap">
         <a class="btn primary" href="#">Go to submission portal</a>
       </div>
-      <p class="note">Portal link (e.g. EasyChair / Google Form) will be added when submissions open on 1 December 2026.</p>
+      <p class="note">The submission portal link will be added here shortly. Until then, please check this page or write to <a href="mailto:samanvaya2027@iitmandi.ac.in">samanvaya2027@iitmandi.ac.in</a>.</p>
     </div>
   </section>
 
@@ -115,36 +122,43 @@
     <div class="wrap">
       <div class="section-head">
         <h2>Registration fees</h2>
-        <p>One fee per participant, by category. There is a single fee for each category, payable until registration closes on 10 May 2027.</p>
+        <p>One fee per participant, by category. The amount depends on when you pay and whether you take part in person or online.</p>
       </div>
       <div class="notice">
-        <p><strong>Fees exclude GST, which is charged as applicable.</strong> The amounts below are final.</p>
+        <p><strong>Fees exclude GST, which is charged as applicable.</strong></p>
       </div>
       <div class="scroll">
-        <table class="stack">
+        <table class="fee-table">
           <thead>
-            <tr><th scope="col">Category</th><th scope="col" class="num">Registration fee</th></tr>
+            <tr><th scope="col">Category</th><th scope="col" class="num">Early bird</th><th scope="col" class="num">Regular</th><th scope="col" class="num">On-site</th><th scope="col" class="num on">Online*</th></tr>
           </thead>
           <tbody>
-            <tr><td data-l="Category">Student participants from India</td><td class="num" data-l="Fee">₹4,500</td></tr>
-            <tr><td data-l="Category">Faculty participants from India</td><td class="num" data-l="Fee">₹6,500</td></tr>
-            <tr><td data-l="Category">Industrial participants from India</td><td class="num" data-l="Fee">₹10,000</td></tr>
-            <tr><td data-l="Category">Participants from SAARC countries</td><td class="num" data-l="Fee">US$75</td></tr>
-            <tr><td data-l="Category">Participants from non-SAARC countries</td><td class="num" data-l="Fee">US$150</td></tr>
+            <tr><th scope="row">SAARC countries</th><td class="num">₹7,000</td><td class="num">₹8,000</td><td class="num">₹10,000</td><td class="num on">₹5,000</td></tr>
+            <tr><th scope="row" class="nowrap">Non-SAARC</th><td class="num">US$200</td><td class="num">US$250</td><td class="num">US$300</td><td class="num on">US$180</td></tr>
+            <tr><th scope="row">India · Students</th><td class="num">₹5,000</td><td class="num">₹6,000</td><td class="num">₹8,000</td><td class="num on">₹3,000</td></tr>
+            <tr><th scope="row">India · Faculty</th><td class="num">₹7,000</td><td class="num">₹8,000</td><td class="num">₹10,000</td><td class="num on">₹5,000</td></tr>
+            <tr><th scope="row">India · Industry</th><td class="num">₹9,000</td><td class="num">₹10,000</td><td class="num">₹12,000</td><td class="num on">₹7,000</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="note">All fees are per participant and exclude GST, which is charged as applicable.</p>
+      <p class="note reg-fnote">*For online participation and online presentation.</p>
+      <ul class="reg-list">
+        <li><strong>Early bird:</strong> fee paid by 15 April 2027.</li>
+        <li><strong>Regular:</strong> fee paid by 15 May 2027.</li>
+        <li><strong>On-site:</strong> fee paid at the venue.</li>
+      </ul>
+      <p class="muted small">All fees are per participant.</p>
       <div class="grid g2 reg-gap">
         <div class="card">
-          <h3>The fee includes</h3>
+          <h3>The in-person fee includes</h3>
           <ul class="reg-list">
             <li>Conference kit with programme and book of abstracts</li>
             <li>Admission to all keynote lectures, contributed sessions and the poster session</li>
             <li>Lunch on all three days, and morning and afternoon tea</li>
-            <li>The conference dinner on the evening of 31 May</li>
+            <li>The conference dinner on the evening of 9 June</li>
             <li>Certificate of participation or presentation</li>
           </ul>
+          <p class="muted small">The online fee covers access to the online sessions and a certificate of participation or presentation. It does not include meals or the conference kit.</p>
         </div>
         <div class="card">
           <h3>The fee does not include</h3>
@@ -173,7 +187,7 @@
           <a class="btn primary" href="#">Registration form</a>
         </div>
         <p class="note">The registration form link will be added when registration opens.</p>
-        <p>Questions about fees and payments: the Finance Secretary, Dr. Qaiser Jahan, via the conference email <a href="mailto:samanvaya.smss@gmail.com">samanvaya.smss@gmail.com</a>.</p>
+        <p>Questions about fees and payments: the Finance Secretary, Dr. Qaiser Jahan, via the conference email <a href="mailto:samanvaya2027@iitmandi.ac.in">samanvaya2027@iitmandi.ac.in</a>.</p>
       </div>
       <div class="card">
         <h3>Bank transfer details</h3>
@@ -218,7 +232,7 @@
           <p class="muted small">Indicative rates and a list of hotels: to be announced</p>
         </div>
       </div>
-      <p class="reg-gap">Requests for on-campus rooms can be made in the registration form. Accommodation is handled by the Hospitality and Accommodation Committee (Chair: Dr. Preeti); write to <a href="mailto:samanvaya.smss@gmail.com">samanvaya.smss@gmail.com</a> with any questions. Directions to Kamand are on the <a href="travel.html">Travel</a> page.</p>
+      <p class="reg-gap">Requests for on-campus rooms can be made in the registration form. Accommodation is handled by the Hospitality and Accommodation Committee (Chair: Dr. Preeti); write to <a href="mailto:samanvaya2027@iitmandi.ac.in">samanvaya2027@iitmandi.ac.in</a> with any questions. Directions to Kamand are on the <a href="travel.html">Travel</a> page.</p>
     </div>
   </section>
 
@@ -228,8 +242,8 @@
         <h2>Cancellation and refunds</h2>
         <p>Cancellations must be sent by email to the organisers, quoting the transaction reference.</p>
         <ul class="reg-list">
-          <li>Cancellations received on or before 30 April 2027: 80% of the fee is refunded.</li>
-          <li>Cancellations received after 30 April 2027: no refund.</li>
+          <li>Cancellations received before 15 May 2027: 80% of the fee is refunded.</li>
+          <li>Cancellations received on or after 15 May 2027: no refund.</li>
           <li>A registered participant may transfer the registration to another person in the same category at no charge, by informing the organisers before the conference.</li>
         </ul>
         <p class="muted small">Refunds are made to the original payment account after the conference. Bank charges, if any, are deducted.</p>
@@ -252,7 +266,11 @@
       <div>
         <details>
           <summary>Can I attend without presenting?</summary>
-          <div><p>Yes. Anyone may register as a participant without submitting an abstract, until registration closes on 10 May 2027, subject to the capacity of the venue.</p></div>
+          <div><p>Yes. Anyone may register as a participant without submitting an abstract, at the early-bird rate until 15 April 2027, at the regular rate until 15 May 2027, or on site at the venue, subject to the capacity of the venue.</p></div>
+        </details>
+        <details>
+          <summary>Can I participate online?</summary>
+          <div><p>Yes. Papers may be presented online at the online fee, and participants may also attend the online sessions without presenting. Posters are presented in person only.</p></div>
         </details>
         <details>
           <summary>Can I submit more than one abstract?</summary>
@@ -279,7 +297,7 @@
   <div class="wrap">
     <div>
       <div class="flogo"><img src="assets/smss-logo.png" alt="" width="62" height="56"><div class="fname">SAMANVAYA 2027</div></div>
-      <p>International Conference on Pure and Applied Mathematics<br>31 May – 2 June 2027<br>School of Mathematical and Statistical Sciences<br>Indian Institute of Technology Mandi, Kamand, Himachal Pradesh 175075</p>
+      <p>International Conference on Mathematical, Statistical, Computational Modelling, Analysis and Application<br>9–11 June 2027<br>School of Mathematical and Statistical Sciences<br>Indian Institute of Technology Mandi, Kamand, Himachal Pradesh 175075</p>
     </div>
     <div>
       <h4>Conference</h4>
@@ -296,7 +314,7 @@
         <li><a href="registration.html">Registration &amp; submission</a></li>
         <li><a href="travel.html">Travel &amp; attractions</a></li>
         <li><a href="contact.html">Contact</a></li>
-        <li><a href="mailto:samanvaya.smss@gmail.com">samanvaya.smss@gmail.com</a></li>
+        <li><a href="mailto:samanvaya2027@iitmandi.ac.in">samanvaya2027@iitmandi.ac.in</a></li>
       </ul>
     </div>
   </div>

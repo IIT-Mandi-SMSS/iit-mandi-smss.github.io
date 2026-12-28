@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Committees | SAMANVAYA 2027</title>
-<meta name="description" content="SAMANVAYA 2027: an international conference on pure and applied mathematics, 31 May – 2 June 2027, School of Mathematical and Statistical Sciences, IIT Mandi.">
+<meta name="description" content="SAMANVAYA 2027: International Conference on Mathematical, Statistical, Computational Modelling, Analysis and Application, 9–11 June 2027, School of Mathematical and Statistical Sciences, IIT Mandi.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
@@ -23,6 +23,14 @@ img.avatar{display:block;object-fit:cover;background:var(--bg2);border:3px solid
 .com-list li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;padding:9px 0;border-top:1px solid var(--line);font-weight:500}
 .com-list li:first-child{border-top:0}
 .com-card .later{margin:0;font-style:italic;color:var(--muted)}
+.sci-group+.sci-group{margin-top:clamp(28px,3.5vw,44px)}
+.sci-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0 0 12px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+.sci-head .chip{font-family:var(--sans);letter-spacing:0}
+.sci-list{list-style:none;margin:0;padding:0;columns:3 17rem;column-gap:clamp(20px,3vw,40px)}
+.sci-list li{break-inside:avoid;display:flex;flex-direction:column;gap:1px;padding:10px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.sci-name{font-weight:600}
+.sci-aff{color:var(--muted);font-size:14.5px;line-height:1.4}
+@media(max-width:460px){.sci-list{columns:1}}
 @media(max-width:460px){.card.person .avatar.lg{width:108px;height:108px;font-size:30px}}
 </style>
 </head>
@@ -32,7 +40,7 @@ img.avatar{display:block;object-fit:cover;background:var(--bg2);border:3px solid
   <div class="bar">
     <a class="brand" href="index.html" aria-label="SAMANVAYA 2027 home">
       <img src="assets/smss-logo.png" alt="School of Mathematical and Statistical Sciences logo" width="44" height="40">
-      <span><b>SAMANVAYA 2027</b><span>IIT Mandi · 31 May – 2 June 2027</span></span>
+      <span><b>SAMANVAYA 2027</b><span>IIT Mandi · 9–11 June 2027</span></span>
     </a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav"><i></i>Menu</button>
     <nav class="nav" id="site-nav" aria-label="Main">
@@ -77,7 +85,7 @@ img.avatar{display:block;object-fit:cover;background:var(--bg2);border:3px solid
         <div class="card person"><img class="avatar lg" src="assets/people/samir-shukla.jpg" alt="Dr. Samir Shukla" width="132" height="132" loading="lazy"><span class="chip">Research Group 2</span><span class="name">Dr. Samir Shukla</span><span class="aff">SMSS, IIT Mandi</span></div>
         <div class="card person"><img class="avatar lg" src="assets/people/manoj-thakur.jpg" alt="Prof. Manoj Thakur" width="132" height="132" loading="lazy"><span class="chip">Research Group 3</span><span class="name">Prof. Manoj Thakur</span><span class="aff">SMSS, IIT Mandi</span></div>
       </div>
-      <p class="note com-gap">The Advisory Committee and the Scientific Programme Committee will be announced.</p>
+      <p class="note com-gap">The proposed members of the <a href="#scientific-committee">Scientific Committee</a> are listed below.</p>
     </div>
   </section>
 
@@ -164,18 +172,55 @@ img.avatar{display:block;object-fit:cover;background:var(--bg2);border:3px solid
     </div>
   </section>
 
-  <section class="band">
+  <section class="band" id="scientific-committee" aria-labelledby="sci-title">
     <div class="wrap">
-      <div class="grid g2">
-        <div class="card">
-          <h3>National and International Advisory Committee</h3>
-          <p>The members of the advisory committee will be announced.</p>
-        </div>
-        <div class="card">
-          <h3>Scientific Programme Committee</h3>
-          <p>The members of the scientific programme committee will be announced.</p>
-        </div>
+      <div class="section-head">
+        <h2 id="sci-title">Scientific Committee</h2>
+        <p>Proposed members</p>
       </div>
+      <div class="sci-group">
+        <h3 class="sci-head">International <span class="chip">12 members</span></h3>
+        <ul class="sci-list">
+            <li><span class="sci-name">Prof. Alan Jeffrey Giacomin</span><span class="sci-aff">Queen's University, Canada (Retd.)</span></li>
+            <li><span class="sci-name">Prof. Enrique Zuazua</span><span class="sci-aff">FAU Erlangen–Nürnberg, Germany</span></li>
+            <li><span class="sci-name">Prof. Jitesh Gajjar</span><span class="sci-aff">University of Manchester, UK</span></li>
+            <li><span class="sci-name">Prof. Juan J. Nieto</span><span class="sci-aff">Univ. of Santiago de Compostela, Spain</span></li>
+            <li><span class="sci-name">Prof. Marko Kostić</span><span class="sci-aff">University of Novi Sad, Serbia</span></li>
+            <li><span class="sci-name">Prof. Martin Bohner</span><span class="sci-aff">Missouri S&amp;T, USA</span></li>
+            <li><span class="sci-name">Prof. Mohd. Sajid</span><span class="sci-aff">Qassim University, Saudi Arabia</span></li>
+            <li><span class="sci-name">Prof. N. Balakrishnan</span><span class="sci-aff">McMaster University, Canada</span></li>
+            <li><span class="sci-name">Prof. Prashanta Dutta</span><span class="sci-aff">Washington State University, USA</span></li>
+            <li><span class="sci-name">Prof. Ram Balachandar</span><span class="sci-aff">University of Windsor, Canada</span></li>
+            <li><span class="sci-name">Prof. Somdatta Goswami</span><span class="sci-aff">Johns Hopkins University, USA</span></li>
+            <li><span class="sci-name">Prof. Vijay P. Singh</span><span class="sci-aff">Texas A&amp;M University, USA</span></li>
+        </ul>
+      </div>
+      <div class="sci-group">
+        <h3 class="sci-head">National <span class="chip green">20 members</span></h3>
+        <ul class="sci-list">
+            <li><span class="sci-name">Prof. A. K. Nandakumaran</span><span class="sci-aff">IISc Bengaluru</span></li>
+            <li><span class="sci-name">Prof. Amiya K. Pani</span><span class="sci-aff">BITS Pilani, Goa Campus</span></li>
+            <li><span class="sci-name">Prof. Arti Pandey</span><span class="sci-aff">IIT Ropar</span></li>
+            <li><span class="sci-name">Prof. B. V. Rathish Kumar</span><span class="sci-aff">IIT Kanpur</span></li>
+            <li><span class="sci-name">Prof. Basudeb Datta</span><span class="sci-aff">TCG CREST Kolkata, IISc (Retd.)</span></li>
+            <li><span class="sci-name">Prof. Jiten C. Kalita</span><span class="sci-aff">IIT Guwahati</span></li>
+            <li><span class="sci-name">Prof. K. Sreenadh</span><span class="sci-aff">IIT Delhi</span></li>
+            <li><span class="sci-name">Prof. Kusum Deep</span><span class="sci-aff">IIT Roorkee (Retd.)</span></li>
+            <li><span class="sci-name">Prof. Nandini Nilakantan</span><span class="sci-aff">IIT Kanpur</span></li>
+            <li><span class="sci-name">Prof. Neela Nataraj</span><span class="sci-aff">IIT Bombay</span></li>
+            <li><span class="sci-name">Prof. Priyavrat Deshpande</span><span class="sci-aff">CMI Chennai</span></li>
+            <li><span class="sci-name">Prof. Rekha Santhanam</span><span class="sci-aff">IIT Bombay</span></li>
+            <li><span class="sci-name">Prof. Sanjeev Kumar</span><span class="sci-aff">IIT Roorkee</span></li>
+            <li><span class="sci-name">Prof. Shiv Kumar Gupta</span><span class="sci-aff">IIT Roorkee</span></li>
+            <li><span class="sci-name">Prof. Siddhartha Pratim Chakrabarty</span><span class="sci-aff">IIT Guwahati</span></li>
+            <li><span class="sci-name">Prof. Somesh Kumar</span><span class="sci-aff">IIT Kharagpur</span></li>
+            <li><span class="sci-name">Prof. Somnath Bhattacharyya</span><span class="sci-aff">IIT Kharagpur</span></li>
+            <li><span class="sci-name">Prof. Subrahmanya Sastry Challa</span><span class="sci-aff">IIT Hyderabad</span></li>
+            <li><span class="sci-name">Prof. Suresh Chandra</span><span class="sci-aff">IIT Delhi (Retd.)</span></li>
+            <li><span class="sci-name">Prof. Yogesh Mani Tripathi</span><span class="sci-aff">IIT Patna</span></li>
+        </ul>
+      </div>
+      <p class="note com-gap">Scientific Committee members are proposed and may change.</p>
     </div>
   </section>
 
@@ -191,7 +236,7 @@ img.avatar{display:block;object-fit:cover;background:var(--bg2);border:3px solid
   <div class="wrap">
     <div>
       <div class="flogo"><img src="assets/smss-logo.png" alt="" width="62" height="56"><div class="fname">SAMANVAYA 2027</div></div>
-      <p>International Conference on Pure and Applied Mathematics<br>31 May – 2 June 2027<br>School of Mathematical and Statistical Sciences<br>Indian Institute of Technology Mandi, Kamand, Himachal Pradesh 175075</p>
+      <p>International Conference on Mathematical, Statistical, Computational Modelling, Analysis and Application<br>9–11 June 2027<br>School of Mathematical and Statistical Sciences<br>Indian Institute of Technology Mandi, Kamand, Himachal Pradesh 175075</p>
     </div>
     <div>
       <h4>Conference</h4>
@@ -208,7 +253,7 @@ img.avatar{display:block;object-fit:cover;background:var(--bg2);border:3px solid
         <li><a href="registration.html">Registration &amp; submission</a></li>
         <li><a href="travel.html">Travel &amp; attractions</a></li>
         <li><a href="contact.html">Contact</a></li>
-        <li><a href="mailto:samanvaya.smss@gmail.com">samanvaya.smss@gmail.com</a></li>
+        <li><a href="mailto:samanvaya2027@iitmandi.ac.in">samanvaya2027@iitmandi.ac.in</a></li>
       </ul>
     </div>
   </div>
