@@ -23,6 +23,7 @@
 .outline li::marker{color:var(--red)}
 .awards{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .awards li{border-left:4px solid var(--green);padding:6px 0 6px 14px;font-weight:600}
+img.avatar{display:block;object-fit:cover;background:var(--bg2);border:3px solid var(--card);box-shadow:0 0 0 1px var(--line)}
 </style>
 </head>
 <body>
@@ -62,21 +63,25 @@
     <div class="wrap">
       <div class="section-head">
         <h2 id="kn-h">Plenary speakers</h2>
-        <p>The conference will include many plenary talks. Speakers will be announced as they confirm.</p>
+        <p>The conference will include many plenary talks. Two speakers have confirmed so far; more will be announced as they confirm.</p>
       </div>
       <p class="small muted">Names, affiliations, titles and abstracts will be posted here as speakers confirm.</p>
       <div class="grid g4" id="keynotes">
         <article class="card kn person">
-          <div class="avatar lg" aria-hidden="true">P1</div>
-          <div class="name">Plenary Speaker 1</div>
-          <div class="aff">To be announced</div>
+          <img class="avatar lg" src="assets/speakers/vijay-p-singh.jpg" alt="Prof. Vijay P. Singh" width="132" height="132" loading="lazy">
+          <span class="chip green">Confirmed</span>
+          <div class="name">Prof. Vijay P. Singh</div>
+          <div class="aff">Texas A&amp;M University, USA</div>
+          <a class="small" href="https://vijaypsinghtamu.wixsite.com/vsingh" target="_blank" rel="noopener">Profile and research</a>
           <p class="title">Title to be announced</p>
           <details><summary>Abstract</summary><div><p class="small muted">Abstract will be posted here.</p></div></details>
         </article>
         <article class="card kn person">
-          <div class="avatar lg" aria-hidden="true">P2</div>
-          <div class="name">Plenary Speaker 2</div>
-          <div class="aff">To be announced</div>
+          <img class="avatar lg" src="assets/speakers/prashanta-dutta.jpg" alt="Prof. Prashanta Dutta" width="132" height="132" loading="lazy">
+          <span class="chip green">Confirmed</span>
+          <div class="name">Prof. Prashanta Dutta</div>
+          <div class="aff">Washington State University, USA</div>
+          <a class="small" href="https://labs.wsu.edu/mstf/" target="_blank" rel="noopener">Profile and research</a>
           <p class="title">Title to be announced</p>
           <details><summary>Abstract</summary><div><p class="small muted">Abstract will be posted here.</p></div></details>
         </article>
